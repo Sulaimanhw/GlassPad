@@ -7,7 +7,7 @@
 **Your trackpad, but better.**<br>
 Hold a key and your Mac trackpad turns into a control pad.
 
-[![Download for Mac](https://img.shields.io/badge/Download_for_Mac-Free-0A84FF?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/Sulaimanhw/GlassPad/releases/latest/download/GlassPad.zip)
+<a href="https://github.com/Sulaimanhw/GlassPad/releases/latest/download/GlassPad.zip"><img src="download.png" width="260" alt="Download for Mac"></a>
 
 macOS 14 or later · Apple silicon and Intel
 
